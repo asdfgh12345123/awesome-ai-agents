@@ -49,7 +49,7 @@ Awesome AI Agents is a focused list for anyone exploring how AI agents are built
 | [Smolagents](https://github.com/huggingface/smolagents) | 30k+ | Hugging Face agent framework |
 | [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) | 31k+ | Official OpenAI agent framework |
 | [Google ADK](https://github.com/google/adk-python) | 22k+ | Google Agent Development Kit |
-| [Mastra](https://github.com/mastra-ai/mastra) | 29k+ | TypeScript AI agent framework |
+| [Mastra](https://github.com/mastra-ai/mastra) | 30k+ | TypeScript AI agent framework |
 
 ## Multi-Agent Systems
 | Name | Description |
@@ -58,14 +58,14 @@ Awesome AI Agents is a focused list for anyone exploring how AI agents are built
 | [CrewAI Studio](https://github.com/crewAIInc/crewAI) | 61k+ |
 | [AgentVerse](https://github.com/OpenBMB/AgentVerse) | 5k+ |
 | [Generative Agents](https://github.com/joonspk-research/generative_agents) | 22k+ |
-| [Excalidraw AI](https://github.com/excalidraw/excalidraw) | 135k+ |
+| [Excalidraw AI](https://github.com/excalidraw/excalidraw) | 136k+ |
 | [ChatArena](https://github.com/Farama-Foundation/ChatArena) | 2k+ |
 
 ## Coding Agents
 | Name | Description |
 |------|-------------|
 | [SWE-agent](https://github.com/princeton-nlp/SWE-agent) | 21k+ |
-| [OpenDevin](https://github.com/All-Hands-AI/OpenHands) | 93k+ |
+| [OpenDevin](https://github.com/All-Hands-AI/OpenHands) | 94k+ |
 | [Sweep](https://github.com/sweepai/sweep) | 8k+ |
 | [Aider](https://github.com/paul-gauthier/aider) | 50k+ |
 | [Cursor](https://www.cursor.sh/) | AI-first code editor |
@@ -90,7 +90,7 @@ Awesome AI Agents is a focused list for anyone exploring how AI agents are built
 ## Web Agents
 | Name | Description |
 |------|-------------|
-| [Browser Use](https://github.com/browser-use/browser-use) | 120k+ |
+| [Browser Use](https://github.com/browser-use/browser-use) | 121k+ |
 | [Playwright](https://github.com/microsoft/playwright) | 100k+ |
 | [Puppeteer](https://github.com/puppeteer/puppeteer) | 96k+ |
 | [Selenium](https://github.com/SeleniumHQ/selenium) | 35k+ |
@@ -114,7 +114,7 @@ Awesome AI Agents is a focused list for anyone exploring how AI agents are built
 | [Zep](https://github.com/getzep/zep) | 5k+ |
 | [LangMem](https://github.com/langchain-ai/langmem) | 2k+ |
 | [ChromaDB](https://github.com/chroma-core/chroma) | 30k+ |
-| [Qdrant](https://github.com/qdrant/qdrant) | 35k+ |
+| [Qdrant](https://github.com/qdrant/qdrant) | 36k+ |
 
 ## Agent Tools
 | Name | Description |
