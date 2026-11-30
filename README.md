@@ -37,8 +37,8 @@ Awesome AI Agents is a focused list for anyone exploring how AI agents are built
 |------|-------|-------------|
 | [AutoGen](https://github.com/microsoft/autogen) | 62k+ | Multi-agent conversation framework by Microsoft |
 | [CrewAI](https://github.com/joaomdmoura/crewai) | 61k+ | Role-playing AI agent orchestration |
-| [LangGraph](https://github.com/langchain-ai/langgraph) | 45k+ | Stateful multi-actor LLM applications |
-| [MetaGPT](https://github.com/geekan/MetaGPT) | 71k+ | Multi-agent framework for software development |
+| [LangGraph](https://github.com/langchain-ai/langgraph) | 46k+ | Stateful multi-actor LLM applications |
+| [MetaGPT](https://github.com/geekan/MetaGPT) | 72k+ | Multi-agent framework for software development |
 | [ChatDev](https://github.com/OpenBMB/ChatDev) | 35k+ | Communicative agents for software development |
 | [CAMEL](https://github.com/camel-ai/camel) | 18k+ | Communicative Agents for Mind Exploration |
 | [AgentScope](https://github.com/modelscope/agentscope) | 37k+ | Flexible multi-agent platform |
@@ -46,7 +46,7 @@ Awesome AI Agents is a focused list for anyone exploring how AI agents are built
 | [AG2](https://github.com/ag2ai/ag2) | 5k+ | Open-source AgentOS (formerly AutoGen) |
 | [Phidata](https://github.com/phidatahq/phidata) | 43k+ | Build AI Agents with memory |
 | [PydanticAI](https://github.com/pydantic/pydantic-ai) | 21k+ | Agent framework built on Pydantic |
-| [Smolagents](https://github.com/huggingface/smolagents) | 30k+ | Hugging Face agent framework |
+| [Smolagents](https://github.com/huggingface/smolagents) | 31k+ | Hugging Face agent framework |
 | [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) | 31k+ | Official OpenAI agent framework |
 | [Google ADK](https://github.com/google/adk-python) | 22k+ | Google Agent Development Kit |
 | [Mastra](https://github.com/mastra-ai/mastra) | 30k+ | TypeScript AI agent framework |
@@ -58,14 +58,14 @@ Awesome AI Agents is a focused list for anyone exploring how AI agents are built
 | [CrewAI Studio](https://github.com/crewAIInc/crewAI) | 61k+ |
 | [AgentVerse](https://github.com/OpenBMB/AgentVerse) | 5k+ |
 | [Generative Agents](https://github.com/joonspk-research/generative_agents) | 22k+ |
-| [Excalidraw AI](https://github.com/excalidraw/excalidraw) | 136k+ |
+| [Excalidraw AI](https://github.com/excalidraw/excalidraw) | 137k+ |
 | [ChatArena](https://github.com/Farama-Foundation/ChatArena) | 2k+ |
 
 ## Coding Agents
 | Name | Description |
 |------|-------------|
 | [SWE-agent](https://github.com/princeton-nlp/SWE-agent) | 21k+ |
-| [OpenDevin](https://github.com/All-Hands-AI/OpenHands) | 94k+ |
+| [OpenDevin](https://github.com/All-Hands-AI/OpenHands) | 95k+ |
 | [Sweep](https://github.com/sweepai/sweep) | 8k+ |
 | [Aider](https://github.com/paul-gauthier/aider) | 50k+ |
 | [Cursor](https://www.cursor.sh/) | AI-first code editor |
@@ -110,7 +110,7 @@ Awesome AI Agents is a focused list for anyone exploring how AI agents are built
 ## Agent Memory
 | Name | Description |
 |------|-------------|
-| [Mem0](https://github.com/mem0ai/mem0) | 69k+ |
+| [Mem0](https://github.com/mem0ai/mem0) | 70k+ |
 | [Zep](https://github.com/getzep/zep) | 5k+ |
 | [LangMem](https://github.com/langchain-ai/langmem) | 2k+ |
 | [ChromaDB](https://github.com/chroma-core/chroma) | 30k+ |
